@@ -1,4 +1,4 @@
 Hobbies:
--Ski
+-Skate Ski
 -Bike
 -guitar
