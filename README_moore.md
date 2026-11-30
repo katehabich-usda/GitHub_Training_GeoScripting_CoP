@@ -1,0 +1,4 @@
+Hobbies:
+-Ski
+-Bike
+-guitar
